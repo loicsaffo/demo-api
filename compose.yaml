@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    container_name: demo-api
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_VERSION=local
